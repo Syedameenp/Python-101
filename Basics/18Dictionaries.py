@@ -6,3 +6,5 @@ month = {
     "May": "March",
 }
 print(month["Jan"])
+
+print(month.get("Jan"))
