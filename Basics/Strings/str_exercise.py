@@ -2,18 +2,16 @@
 # 1. username is no more than 12 characters
 # 2. username must not contain spaces
 # 3. username must not contain digits
+from idlelib.search import find
 
 username = input("Enter a valid user name: ")
+checkalpha = username.isalpha()
 
-space = " "
-count = username.count("")
-digits = ("1","2")
-
-if space in username:
+if not username.find(" ") == -1:
     print("Username should not contain any spaces")
-elif count > 12:
-    print ("Username should contain less than 12 characters")
-elif digits in username:
+elif len(username) > 12:
+    print("Username should contain less than 12 characters")
+elif checkalpha == False:
     print("Username should not contain any digits")
 else:
     print(f"Your user name is: {username}")
