@@ -5,7 +5,7 @@ MAX_BET = 1000
 MIN_BET = 10
 
 ROWS = 3
-COLS = 3
+COLS = 
 
 symbols = {
     "A" : 2,
